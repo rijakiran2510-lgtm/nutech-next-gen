@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import logo from "@/assets/nutech-logo.svg";
+import logo from "@/assets/nutech-logo.png";
 import { DEPARTMENTS } from "@/lib/nutech-store";
 import { ArrowRight, GraduationCap, Cpu, ShieldCheck, Code2, Building2, Award, Sparkles, BookOpen } from "lucide-react";
 

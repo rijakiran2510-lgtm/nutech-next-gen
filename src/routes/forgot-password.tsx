@@ -1,6 +1,6 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useState } from "react";
-import logo from "@/assets/nutech-logo.svg";
+import logo from "@/assets/nutech-logo.png";
 import { store } from "@/lib/nutech-store";
 import { ArrowLeft, KeyRound } from "lucide-react";
 
