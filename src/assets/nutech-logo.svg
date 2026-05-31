@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B6B53"/>
+      <stop offset="100%" stop-color="#084d3b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="92" fill="url(#g)"/>
+  <circle cx="100" cy="100" r="92" fill="none" stroke="#D4AF37" stroke-width="3"/>
+  <circle cx="100" cy="100" r="78" fill="none" stroke="#D4AF37" stroke-width="1" stroke-dasharray="2 4"/>
+  <path d="M60 140 L60 70 L80 70 L120 120 L120 70 L140 70 L140 140 L120 140 L80 90 L80 140 Z" fill="#fff"/>
+  <text x="100" y="172" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#D4AF37" letter-spacing="3">NUTECH</text>
+  <path d="M30 100 Q100 30 170 100" stroke="#D4AF37" stroke-width="1.5" fill="none" opacity="0.6"/>
+</svg>
