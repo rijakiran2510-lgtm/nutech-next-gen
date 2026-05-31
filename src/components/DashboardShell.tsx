@@ -1,6 +1,6 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { GraduationCap, LogOut, Users, ClipboardCheck, BarChart3, Home } from "lucide-react";
-import logo from "@/assets/nutech-logo.svg";
+import logo from "@/assets/nutech-logo.png";
 import { setLoggedIn } from "@/lib/nutech-store";
 import { useNavigate } from "@tanstack/react-router";
 
