@@ -5,10 +5,10 @@
 //     error logger plugins, and sandbox detection (port/host/strictPort).
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
-// When deploying on Vercel (VERCEL=1 is set automatically), switch the nitro
-// preset to "vercel" so the build emits a `.vercel/output` directory that
-// Vercel's Build Output API picks up. In every other environment we keep the
-// default behaviour (Lovable sandbox -> cloudflare, local -> vite only).
+// When Vercel runs the build, VERCEL=1 is set automatically. We switch the
+// nitro preset to "vercel" so the build emits a Vercel Build Output API
+// directory (.vercel/output) that Vercel picks up natively. Outside of
+// Vercel, behaviour stays at the package default (cloudflare).
 const isVercel = !!process.env.VERCEL;
 
 export default defineConfig({
@@ -21,8 +21,8 @@ export default defineConfig({
           preset: "vercel",
           output: {
             dir: ".vercel/output",
-            publicDir: "static",
-            serverDir: "functions/__server.func",
+            publicDir: ".vercel/output/static",
+            serverDir: ".vercel/output/functions/__server.func",
           },
         },
       }
