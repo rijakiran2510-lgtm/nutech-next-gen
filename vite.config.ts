@@ -15,5 +15,16 @@ export default defineConfig({
   tanstackStart: {
     server: { entry: "server" },
   },
-  ...(isVercel ? { nitro: { preset: "vercel" } } : {}),
+  ...(isVercel
+    ? {
+        nitro: {
+          preset: "vercel",
+          output: {
+            dir: ".vercel/output",
+            publicDir: "static",
+            serverDir: "functions/__server.func",
+          },
+        },
+      }
+    : {}),
 });
